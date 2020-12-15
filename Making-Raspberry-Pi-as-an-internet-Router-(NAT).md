@@ -141,7 +141,7 @@ ssh pi@192.168.4.1
 By this point, the Raspberry Pi is acting as an access point, and other devices can associate with it. Associated devices can access the Raspberry Pi access point via its IP address for operations such as `rsync`, `scp`, or `ssh`.
 
 
-## Router solution 1: 3G dongle (eth1) as outbound and onboard wifi (wlan0) as router
+### Router solution 1: 3G dongle (eth1) as outbound and onboard wifi (wlan0) as router
 
 Below solution is found to be useful on Jessie and Stretch
 
@@ -154,7 +154,7 @@ systemctl disable wpa_supplicant
 The reason **wpa_supplicant** needs to be disabled is because it controls **wlan0** as a guest, rather than a host. If **wpa_supplicant** is not disabled, both **dhcpcd** (configure ip as 192.168.0.1) and **wpa_supplicant** will fight for controlling the onboard WI-FI, which is demonstrated by showing hotspot during booting, while hotspot disappear after booting is completed.
 
 
-## Router solution 2: antenna Wi-Fi (wlan1) as outbound and onboard Wi-Fi (wlan0) as router
+### Router solution 2: antenna Wi-Fi (wlan1) as outbound and onboard Wi-Fi (wlan0) as router
 
 We designed this solution as it appears to be that RPI failed to provide power to network devices as their IP addresses keeps on swapping (wlan0 becomes wlan1) and neither tether nor internet is stable.
 
@@ -185,14 +185,15 @@ systemctl enable wpa_supplicant@wlan0.conf
 TO201214 tested to work well with rpi4-stretch with Wenqiang. However, it is found that rpi0 tends to create a interfce with a name of wlx$mac where $mac is the mac address of the WI-FI dongle.
 
 
-reference:
+From above, user will be able to enjoy the routering service provided by Raspberry Pi
 
+reference:
 https://raspberrypi.stackexchange.com/questions/37920/how-do-i-set-up-networking-wifi-static-ip-address/37921#37921
 
 
 ## ----------------------------------------------------------------------------------
 <a name="internet-sharing"></a>
-## Using the Raspberry Pi as an access point to share an internet connection (bridge) NOT NECESSARY
+## **NOT NECESSARY** Using the Raspberry Pi as an access point to share an internet connection (bridge) 
 
 One common use of the Raspberry Pi as an access point is to provide wireless connections to a wired Ethernet connection, so that anyone logged into the access point can access the internet, providing of course that the wired Ethernet on the Pi can connect to the internet via some sort of router.
 
