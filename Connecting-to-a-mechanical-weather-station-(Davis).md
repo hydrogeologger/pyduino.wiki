@@ -1,7 +1,3 @@
----
-layout: post
-title: weather station
----
 
 # Davis weather station set up
 To set up a weather station, you should prepare:
