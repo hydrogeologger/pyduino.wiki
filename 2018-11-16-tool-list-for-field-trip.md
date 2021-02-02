@@ -1,7 +1,4 @@
----
-layout: post
-title: Tool list for preparing field trip
----
+
 | Items | Specs | Commands |
 |-------|--------|---------|
 | Matt | a large piece | protect instruments |
