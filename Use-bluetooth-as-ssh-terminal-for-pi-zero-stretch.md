@@ -6,7 +6,7 @@
 apt-get install bluez-tools
 ```
 
-In **/etc/systemd/network/pan0.netdev**
+In **/etc/systemd/network/pan0.netdev**, add the following lines
 
 ```
 [NetDev]
@@ -15,7 +15,7 @@ Kind=bridge
 
 ```
 
-In **/etc/systemd/network/pan0.network**
+In **/etc/systemd/network/pan0.network**, write:
 
 ```
 [Match]
@@ -57,7 +57,7 @@ Type=simple
 WantedBy=multi-user.target
 ```
 
-
+run the following commands in prompt:
 
 ```
 systemctl enable systemd-networkd
@@ -166,7 +166,21 @@ Finally
 sudo bt-adapter --set Discoverable 1
 ```
 
-In stretch, no password is needed, after paired, it is necessary to right click the bluetooth icon -> join a personal area network 
+Note that the above command will set to 0 after reboot, so we will need to permanently set the Bluetooth discoverable by editing the file ** /etc/bluetooth/main.conf**
+
+
+```
+DiscoverableTimeout = 0
+```
+
+
+
+Connecting by Windows 10,  go to bluetooth -> add bluetooth or device -> bluetooth (now searching for device) -> click connecting -> right click bluetooth icon and right click and select 'join a personal area network' -> right click the device and select 'connect using access point' -> open up putty and ssh to 
+ 
+In stretch, no password is needed, after paired, it is necessary to right click the bluetooth icon -> join a personal area network 172.20.1.1
+
+
+
 
 reference:
 https://raspberrypi.stackexchange.com/questions/29504/how-can-i-set-up-a-bluetooth-pan-connection-with-a-raspberry-pi-and-an-ipod
