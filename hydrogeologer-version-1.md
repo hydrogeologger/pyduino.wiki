@@ -1,7 +1,4 @@
----
-layout: post
-title: hydrogeolog update
----
+
 
 ## learning from TMA9548 i2c multiplexer
 
@@ -10,7 +7,7 @@ it is found that if all the sensors connected to 9548 are not powered at the sam
 the way of getting around this is switch on all the sensors before reading, and switched them off all once. one could also connect reset (5v) to downside switch, or simply do a power control
 
 
-## wish list form V2
+## wish list from V2
    a.more holes for support the board
    b.reset arduino
    c.reverse switch for pi
