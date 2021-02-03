@@ -166,7 +166,7 @@ Finally
 sudo bt-adapter --set Discoverable 1
 ```
 
-Note that the above command will set to 0 after reboot, so we will need to permanently set the Bluetooth discoverable by editing the file ** /etc/bluetooth/main.conf**
+Note that the above command will set to 0 after reboot, so we will need to permanently set the Bluetooth discoverable by editing the file **/etc/bluetooth/main.conf**
 
 
 ```
@@ -179,8 +179,16 @@ Connecting by Windows 10,  go to bluetooth -> add bluetooth or device -> bluetoo
  
 In stretch, no password is needed, after paired, it is necessary to right click the bluetooth icon -> join a personal area network 172.20.1.1
 
+Note: It is strongly suggested that the user of the datalogger need to change their datalogger name to a unique name, so that user will not be confused by which dataloggers to connect to, when multiple loggers having the same name are powered on at the same time in a confined space (e.g., lab).
 
+Assuming the default datalogger name is 'raspberrypi', and your desired name is 'hydrogeologger' (which could be infiltration_project,dp, and so on, without space) you could change the name by issuing the following command as superuser: 
 
+```
+sed -i '${s/raspberrypi/hydrogeologger/}' /etc/hosts
+sed -i '${s/raspberrypi/hydrogeologger/}' /etc/hostname
+```
+
+then reboot the pi
 
 reference:
 https://raspberrypi.stackexchange.com/questions/29504/how-can-i-set-up-a-bluetooth-pan-connection-with-a-raspberry-pi-and-an-ipod
