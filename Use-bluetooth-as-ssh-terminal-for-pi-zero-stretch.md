@@ -1,3 +1,5 @@
+# Note
+May need to vnc in to rpi to enable bluetooth
 
 ## use bluetooth as ssh terminal for pi zero stretch
 
