@@ -100,6 +100,13 @@
 1. Wire rope thimble
 1. Zenith 3mm Stainless Steel Wire Rope Grip from Bunnings to tie guy wires
 1. Turnbuckle for tightening guy wires
+1. extra tapes to seal any luggagues during the trip. note that tape can not be put in the on board luggage.
+1. safty helmet if requried
+1. steel cap shoes
+1. high viz clothing, hats, and sunglasses.
+1. check the size of the check in baggage. note that the size of the check in luggage should be at most 48 cm + 34 cm + 23 cm ( to fit in the enclosure) or 1 x 105 cm (the dimension added up )
+1. masks during pandemic 
+
 
 ## check list before departing from field
 1. Use long-nose pliers to check Individual cable connection to din rails
@@ -123,9 +130,3 @@
 1. Check if solar panel and solar intensity sensor are facing north, enclosure are facing south (to avoid over heat by sun)
 1. Check if the enclosure is locked properly
 1. Take a few good photos of the setup and surrounding environment
-
-
-
-
-
-
