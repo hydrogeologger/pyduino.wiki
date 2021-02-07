@@ -60,7 +60,18 @@
 1. Driller, charger and battery
 1. Metal drill bits (for enlarge holes)
 1. Mansory drill bits (if tripod is placed on the mansory ground)
-1. Auger to dig holes for placing sensors
+1. Auger to dig holes for placing sensors.
+1. if soil sampling is needed, sampler, cap, spade, wooden panel, large hammer, glove and helmet
+1. if soil elevation needs to be measured, layer leveler, gps, ruler, tripod, drones, charger, extra blades
+1. if a rental car is used, ensure large bag is ordered to pick up any wastes and wrap all the dirty equipment afer use, also bring mobile mount in case gps can not be able to be mounted, also that car park may need to be booked at the hotel separately.
+1. 
+
+## meals
+1. esky
+1. 10 letre water
+1. water bottle
+1. waste bag to carry away any luggage during the trip
+ 
 
 ## Consumables
 1. Insulation tape for taping battery and gavanilsed cables
