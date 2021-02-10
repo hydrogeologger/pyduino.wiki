@@ -1,5 +1,10 @@
 # Datalogger Serial Commands & Arguments
 
+## NOTE
+1. Onboard humidity and temperature sensor, DHT22 is attached to `analog 0` do not connect analog sensor to the port if onboard DHT22 is installed
+2. Vsense: used for detecting battery voltage for offgrid deployment, attached to `analog 15` and `power switch 9`, do not use analog 15 or power 9 if vsense is implemented
+	* Please make sure both vsense jumper/shunt are connected
+
 ## Serial Communication Check "handshake"
 Test if serial communication is setup correctly
 ```
@@ -95,3 +100,29 @@ sdi-12,50,power,22,power_off,0,default_cmd,read,debug,1
 Change address, power off when done
 sdi-12,50,power,22,default_cmd,change,7,debug,1
 ```
+
+## Manual Power Switching
+Used to manually toggle power switches
+
+`power_switch,<power switch pin>`
+
+***Switches:***
+- 3 - 5: *Digital/PWM only ports*
+- 8, 9: *12 volt capable switches, view note above for switch 9, pwm compatible*
+- 10 - 13: *Reverse logic switches, default state is on. pwm compatible*
+- 22 - 49: *Standard 5 volt switches*
+
+***Arguments:***
+ - **power_switch_status:** *0 - off. 1 - On*
+
+Example:
+```
+Turn on switch 22
+power_switch,22,power_switch_status,1
+
+Reverse logic switches
+Turn off switch 10
+power_switch,10,power_switch_status,1
+
+### Note
+Current bug exists for switches 8 to 13 incorrectly operating as PWM switches if using "power_switch" command
