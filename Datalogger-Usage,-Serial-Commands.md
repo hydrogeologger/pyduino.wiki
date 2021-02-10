@@ -16,6 +16,11 @@ Command to obtain readings from analog sensors
 
 `analog,<analog pin>`
 
+***Analog Ports:*** 0 - 15
+
+- 0: *Do not use if onboard DHT22 is installed*
+- 15: *Used in conjunction with vsense, do not use if vsense is employed*
+
 ***Arguments:***
  - **power:** *Power switch number*
  - **points:** *Number of readings to be stored*
@@ -110,7 +115,8 @@ Used to manually toggle power switches
 
 ***Switches:***
 - 3 - 5: *Digital/PWM only ports*
-- 8, 9: *12 volt capable switches, view note above for switch 9, pwm compatible*
+- 8, 9: *12 volt capable switches, pwm compatible*
+	 - 9: Used in conjunction with vsense, do not use if vsense employed
 - 10 - 13: *Reverse logic switches, default state is on. pwm compatible*
 - 22 - 49: *Standard 5 volt switches*
 
