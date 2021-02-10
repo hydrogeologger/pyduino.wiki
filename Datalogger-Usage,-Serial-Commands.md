@@ -123,6 +123,7 @@ power_switch,22,power_switch_status,1
 Reverse logic switches
 Turn off switch 10
 power_switch,10,power_switch_status,1
+```
 
 ### Note
 Current bug exists for switches 8 to 13 incorrectly operating as PWM switches if using "power_switch" command
