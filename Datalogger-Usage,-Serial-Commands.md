@@ -135,3 +135,64 @@ power_switch,10,power_switch_status,1
 
 ### Note
 Current bug exists for switches 8 to 13 incorrectly operating as PWM switches if using "power_switch" command
+
+
+## Suction Sensor
+### Search Sensor
+Find address of suction sensor on data pin
+
+`ds18b20_search,<data pin>`
+
+***Arguments:***
+ - **power:** *Power switch number*
+
+***Returns:*** *Rom = <64-bit ROM Code>*
+
+Example:
+| 8-bit family | 48-bit serial | 8-bit CRC
+|--|--|--|
+| 28 | 5A 40 A1 A 0 0 | 5A |
+
+
+### Read Sensor
+Command to obtain suction sensor readings, readings is performed in following group/case.
+<1x baseline><[otno]x heated><[otno]x unheated>. There for for otno=5, will return (5 * 2) + 1 = 11 values.
+
+`fred,<address>`
+or
+`fred9,<address>`
+
+***Address:***
+Address is comprised of first 3 bytes (24-bit) ROM 48-bit serial and 8-bit CRC, see above.
+
+`<24-bit address><8-bit CRC>`
+
+Example:
+| 24-bit Address| ??? |
+| -- | -- |
+| 5A 40 A1 | A 0 0 |
+
+| 24-bit Address|
+| -- |
+| 5A |
+
+Address of Device to Send
+| 24-bit Address| 8-bit CRC|
+| -- | -- |
+| 5A 40 A1 | 5A |
+
+`Addr= 5A 40 A1 5A`
+
+
+***Arguments:***
+ - **dgin:** *Digital port number, 3 - 5, 50 - 53*
+ - **snpw:** *Power switch number*
+ - **htpw:** *Heater power port number*
+ - **itv:** *Time in milliseconds between readings*
+ - **otno:** *Number of readings when heater is on and off, i.e otno=2, 4 readings total*
+
+Example:
+```
+fred,5A40A15A,dgin,5,snpw,49,htpw,48,itv,1000,otno,5,debug,0
+fred9,5A40A15A,dgin,5,snpw,49,htpw,48,itv,1000,otno,5,debug,0
+```
