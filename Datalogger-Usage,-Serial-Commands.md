@@ -149,6 +149,11 @@ Find address of suction sensor on data pin
 ***Returns:*** *Rom = <64-bit ROM Code>*
 
 Example:
+```
+> ds18b20_search,5,power,49
+ds18b20_search,5,0ROM = 28 5A 40 A1 A 0 0 5A,  Temperature = 85.00 Celsius, 185.00 Fahrenheit
+```
+
 | 8-bit family | 48-bit serial | 8-bit CRC
 |--|--|--|
 | 28 | 5A 40 A1 A 0 0 | 5A |
