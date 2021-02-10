@@ -47,11 +47,13 @@ dht22,54,power,2,points,5,dummies,3,interval_mm,1000,debug,1
 
 
 ## I2C Sensors
-**Search I2C Multiplexer**
+**Scan I2C Multiplexer**
+List i2c devices installed via multiplexer
 ```
 9548_search
 ```
 **Sensor Reading**
+
 `9548,<i2c sensor type>`
 
 ***Acceptable Types:***
