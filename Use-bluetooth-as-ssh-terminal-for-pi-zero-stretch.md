@@ -12,7 +12,7 @@ rfkill unblock bluetooth
 apt-get install bluez-tools
 ```
 
-In **/etc/systemd/network/pan0.netdev**, add the following lines
+Creat the file **/etc/systemd/network/pan0.netdev**, add the following lines
 
 ```
 [NetDev]
