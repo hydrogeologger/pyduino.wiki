@@ -12,7 +12,7 @@ rfkill unblock bluetooth
 apt-get install bluez-tools
 ```
 
-Creat the file **/etc/systemd/network/pan0.netdev**, add the following lines
+Go to 'superuser' mode and create the file **/etc/systemd/network/pan0.netdev**, add the following lines
 
 ```
 [NetDev]
@@ -21,7 +21,7 @@ Kind=bridge
 
 ```
 
-In **/etc/systemd/network/pan0.network**, write:
+Create the file **/etc/systemd/network/pan0.network**, write:
 
 ```
 [Match]
@@ -33,7 +33,7 @@ DHCPServer=yes
 ```
 
 
-In **/etc/systemd/system/bt-agent.service**
+Create the file **/etc/systemd/system/bt-agent.service**
 
 ```
 [Unit]
@@ -48,7 +48,7 @@ WantedBy=multi-user.target
 ```
 
 
-In **/etc/systemd/system/bt-network.service**
+Create the file **/etc/systemd/system/bt-network.service**
 
 ```
 [Unit]
