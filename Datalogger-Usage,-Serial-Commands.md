@@ -78,6 +78,7 @@ Example:
 ```
 9548,0,type,sht31,power,-1,points,5,dummies,3,interval_mm,10,debug,1
 9548,0,type,sht31,points,5,dummies,3,interval_mm,10,debug,1
+9548,0,type,si1145,debug,1
 ```
 
 ## SDI-12 Sensors
