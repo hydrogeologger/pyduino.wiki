@@ -82,7 +82,7 @@ Example:
 ```
 
 ## SDI-12 Sensors
-`sdi-12,<sdi12 data pin>`
+`SDI-12,<sdi12 data pin>`
 
 ***Data Pins:***
 50, 51, 52, 53
@@ -99,14 +99,14 @@ Example:
 Example:
 ```
 Take reading, no power switch used
-sdi-12,50,default_cmd,read,debug,1
-sdi-12,50,power,-1,default_cmd,read,debug,1
+SDI-12,50,default_cmd,read,debug,1
+SDI-12,50,power,-1,default_cmd,read,debug,1
 
 Take reading, do not power off
-sdi-12,50,power,22,power_off,0,default_cmd,read,debug,1
+SDI-12,50,power,22,power_off,0,default_cmd,read,debug,1
 
 Change address, power off when done
-sdi-12,50,power,22,default_cmd,change,7,debug,1
+SDI-12,50,power,22,default_cmd,change,7,debug,1
 ```
 
 ## Manual Power Switching
