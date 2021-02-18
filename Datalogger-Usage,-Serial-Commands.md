@@ -59,13 +59,13 @@ List i2c devices installed via multiplexer
 ```
 **Sensor Reading**
 
-`9548,<i2c sensor type>`
+`9548,<i2c channel>,type,<i2c sensor type>`
 
 ***Acceptable Types:***
 - 5803
 - 58031
-- sht31
-- si1145
+- sht31: humidity,temp
+- si1145: uv
 
 ***Arguments:***
  - **power:** *Power switch number, -1 or omit if not switching*
@@ -76,8 +76,8 @@ List i2c devices installed via multiplexer
 
 Example:
 ```
-9548,sht31,power,-1,points,5,dummies,3,interval_mm,10,debug,1
-9548,sht31,points,5,dummies,3,interval_mm,10,debug,1
+9548,0,type,sht31,power,-1,points,5,dummies,3,interval_mm,10,debug,1
+9548,0,type,sht31,points,5,dummies,3,interval_mm,10,debug,1
 ```
 
 ## SDI-12 Sensors
