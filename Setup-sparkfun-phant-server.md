@@ -1,7 +1,4 @@
----
-layout: post
-title: setup sparkfun phant server
----
+
 1. github page can not vitualise privately served phant
   Currently I have setup a phant server at a virtual machine maintained by nectar, the installation is quite simple, just do: 
 {% highlight bash %}
