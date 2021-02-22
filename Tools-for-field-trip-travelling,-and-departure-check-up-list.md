@@ -141,3 +141,4 @@
 1. Check if solar panel and solar intensity sensor are facing north, enclosure are facing south (to avoid over heat by sun)
 1. Check if the enclosure is locked properly
 1. Take a few good photos of the setup and surrounding environment
+1. Ensure the steel bars, in particular the both ends of them are painted by rust guard before field deployment, as rust tends to develop at the corner of the steel bar where they were cut, and will eventually cause scale off and collapse over three years!
