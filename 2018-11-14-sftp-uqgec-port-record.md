@@ -1,7 +1,3 @@
----
-layout: post
-title: sftp uqgec localhost port number for pi and pizero devices
----
 
 ### hydrogeologgermini (currently working on the roof for the stanwell project)
 ```bash
@@ -15,8 +11,10 @@ Pi zero is working as wifi router to provide Internet for photon weather station
 ```bash
    ssh pi@localhost -p 1993
 ```
+
 the pi 3 B+ connect to uq wifi
-the pi is working as wifi router
+
+the pi is working as a wifi router
 
 ### hydrogeologgermini (deployed in gelita)
 
