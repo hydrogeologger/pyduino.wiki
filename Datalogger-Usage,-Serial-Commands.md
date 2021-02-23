@@ -6,10 +6,21 @@
 	* Please make sure both vsense jumper/shunt are connected
 
 ## Serial Communication Check "handshake"
+
+This is executed by running */home/pi/pyduino/serial_session.sh* in bash as a normal user.
+
 Test if serial communication is setup correctly
 ```
 abc
 ```
+
+you will see:
+
+```
+abc
+```
+
+returned from the interface, suggesting the communication between PI and Arduino is established correctly. If there is no return from Arduino, it is very likely that other process is using the Arduino (e.g., background python scripts) ensure they are all killed so that Arduino is ready to be used by the *serial_session.sh* 
 
 ## Analog Sensors
 Command to obtain readings from analog sensors
@@ -57,29 +68,60 @@ List i2c devices installed via multiplexer
 ```
 9548_search
 ```
+if an i2c sensor is installed in channel 0, you expect to see:
+
+```
+9548_search,0,TCAScanner ready!
+TCA Port #0
+Found I2C 0x76
+TCA Port #1
+TCA Port #2
+TCA Port #3
+TCA Port #4
+TCA Port #5
+TCA Port #6
+TCA Port #7
+Done
+```
+
 **Sensor Reading**
 
 `9548,<i2c channel>,type,<i2c sensor type>`
 
 ***Acceptable Types:***
-- 5803
-- 58031
+- 5803  # 5803 water pressure sensor with channel 0x76, orginal
+- 5803l  # 5803 water pressure sensor with channel 0x77, note the last letter is l for lima
 - sht31: humidity,temp
 - si1145: uv
 
 ***Arguments:***
- - **power:** *Power switch number, -1 or omit if not switching*
+ - **power:** *Power switch number, -1 or omit if not switching (TO210223 it is necessary to put a dummy number rather than -1*)
  - **points:** *Number of readings to be stored, default if omitted*
  - **dummies:** *Number of readings to be discarded prior to taking actual readings, default if omitted*
  - **interval_mm:**  *Time in milliseconds between readings, default if omitted*
  - **debug:** *1, show debug. 0 or omit, do not show debug info.*
 
-Example:
+Example1:
 ```
 9548,0,type,sht31,power,-1,points,5,dummies,3,interval_mm,10,debug,1
 9548,0,type,sht31,points,5,dummies,3,interval_mm,10,debug,1
 9548,0,type,si1145,debug,1
 ```
+
+Example 2:
+
+with the setup as above, where a 9548 sensor is hooked up at the port 0, inserting:
+
+```
+9548,0,type,5803,power,22,points,3,dummies,3,debug,1,interval_mm,1000,
+```
+returns:
+
+```
+9548,0,power,22,points,3,dummies,3,interval_mm,1000,type,5803,1000.80,1001.00,1000.70,24.51,1000.8,
+```
+
+
 
 ## SDI-12 Sensors
 `SDI-12,<sdi12 data pin>`
