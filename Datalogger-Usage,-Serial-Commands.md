@@ -20,7 +20,12 @@ you will see:
 abc
 ```
 
-returned from the interface, suggesting the communication between PI and Arduino is established correctly. If there is no return from Arduino, it is very likely that other process is using the Arduino (e.g., background python scripts) ensure they are all killed so that Arduino is ready to be used by the *serial_session.sh* 
+returned from the interface, suggesting the communication between PI and Arduino is established correctly.
+
+Debug:
+1.  If there is no return from Arduino, it is very likely that other process is using the Arduino (e.g., background python scripts) ensure they are all killed so that Arduino is ready to be used by the *serial_session.sh* . the second option is to reset PI either from terminal, or press the reset button on the Arduino Board.
+1.  If received part of the expected string, such as *bc* or *c*, just run the command for the second time to ensure receiving *abc*, this is probably because the leading string was lost from the previous attachment.
+
 
 ## Analog Sensors
 Command to obtain readings from analog sensors
@@ -56,11 +61,18 @@ analog,1,power,22,points,5,dummies,3,interval_mm,10,debug,1
  - **debug:** *1, show debug. 0 or omit, do not show debug info.*
 
 Example:
+
+issueing the following command
 ```
-Onboard
 dht22,54,power,2,points,5,dummies,3,interval_mm,1000,debug,1
 ```
+Returns:
 
+```
+dht22,54,power,2,points,5,dummies,3,interval_mm,1000,24.50,68.32,
+```
+
+24.5 and 68.32 are respectively the temperature (Celsius) and humidity (percent) of the ambient environment measured by the onboard sensor.
 
 ## I2C Sensors
 **Scan I2C Multiplexer**
