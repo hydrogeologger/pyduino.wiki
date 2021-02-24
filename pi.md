@@ -287,4 +287,16 @@ apt install raspberrypi-kernel-headers
 
 The header file will be appeared in folder **/usr/src**
 
+
+
+1. check if pi is underpowered
+
+```
+pi@dp19_camera:~ $ vcgencmd get_throttled
+throttled=0x0
+```
+
+
+so 0x0 means it is all good
+
 always try to compare the directory name (*ls /usr/src*)  with the acutal linux kernel (checked by running *uname -a*). if they are unmatched, just update the system up-to-date (*apt update & apt upgrade*)
