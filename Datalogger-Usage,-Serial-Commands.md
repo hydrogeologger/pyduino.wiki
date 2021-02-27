@@ -188,7 +188,7 @@ Reverse logic switches
 Turn off switch 10
 power_switch,10,power_switch_status,1
 
-Toggle PWM at 50% duty cycle
+Switch 8 with 50% duty cycle
 power_switch,8,pwm_status,128
 ```
 
