@@ -177,6 +177,7 @@ Used to manually toggle power switches
 
 ***Arguments:***
  - **power_switch_status:** *0 - off. 1 - On*
+ - **pwm_status:** *0 - 255*, (0 [0% Duty) and 255 [100% duty) will be equivalent to power_switch_status = 0 and = 1 respectively)
 
 Example:
 ```
@@ -186,6 +187,9 @@ power_switch,22,power_switch_status,1
 Reverse logic switches
 Turn off switch 10
 power_switch,10,power_switch_status,1
+
+Toggle PWM at 50% duty cycle
+power_switch,8,pwm_status,128
 ```
 
 ### Note
