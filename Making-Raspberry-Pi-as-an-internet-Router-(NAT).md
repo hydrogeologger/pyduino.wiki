@@ -41,6 +41,8 @@ Now restart the dhcpcd daemon and set up the new `wlan0` configuration:
 sudo service dhcpcd restart
 ```
 
+**critical: when you run this script remotely (e.g., using SSH), it is likely that the connection will be disrupted!! **
+
 ### Configuring the DHCP server (dnsmasq)
 
 The DHCP service is provided by dnsmasq. By default, the configuration file contains a lot of information that is not needed, and it is easier to start from scratch. Rename this configuration file, and edit a new one:
