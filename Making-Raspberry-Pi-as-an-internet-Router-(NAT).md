@@ -142,6 +142,29 @@ ssh pi@192.168.4.1
 
 By this point, the Raspberry Pi is acting as an access point, and other devices can associate with it. Associated devices can access the Raspberry Pi access point via its IP address for operations such as `rsync`, `scp`, or `ssh`.
 
+issuing the command below on a host
+```
+ cat /var/lib/misc/dnsmasq.leases
+```
+is able to find the leased IP addresses to the clients.
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 ### Router solution 1: 3G dongle (eth1) as outbound and onboard wifi (wlan0) as router
 
