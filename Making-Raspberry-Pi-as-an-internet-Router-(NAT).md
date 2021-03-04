@@ -146,6 +146,14 @@ issuing the command below on a host
 ```
  cat /var/lib/misc/dnsmasq.leases
 ```
+
+or
+
+```
+arp -a -n
+```
+
+
 is able to find the leased IP addresses to the clients.
 
 
