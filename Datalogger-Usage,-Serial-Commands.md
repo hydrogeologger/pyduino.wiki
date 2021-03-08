@@ -81,8 +81,14 @@ List i2c devices installed via multiplexer
 9548_search
 ```
 **Reset Multiplexer**
+Command to reset i2c multiplexer by turning it off for a set time
+`9548_reset,<off duration in milliseconds>`
+Usage:
 ```
-9548_reset,<off duration in milliseconds>
+>9548_reset
+9548_reset,400
+>9548_reset,2000
+9548_reset,2000
 ```
 if an i2c sensor is installed in channel 0, you expect to see:
 
