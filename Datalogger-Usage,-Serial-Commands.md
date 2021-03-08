@@ -77,19 +77,9 @@ dht22,54,power,2,points,5,dummies,3,interval_mm,200,24.50,68.32,
 ## I2C Sensors
 **Scan I2C Multiplexer**
 List i2c devices installed via multiplexer
-```
-9548_search
-```
-**Reset Multiplexer**
-Command to reset i2c multiplexer by turning it off for a set time
-`9548_reset,<off duration in milliseconds>`
-Usage:
-```
->9548_reset
-9548_reset,400
->9548_reset,2000
-9548_reset,2000
-```
+
+`9548_search`
+
 if an i2c sensor is installed in channel 0, you expect to see:
 
 ```
@@ -104,6 +94,19 @@ TCA Port #5
 TCA Port #6
 TCA Port #7
 Done
+```
+**Reset Multiplexer**
+
+Command to reset i2c multiplexer by turning it off for a set time
+
+`9548_reset,<off duration in milliseconds>`
+
+Usage:
+```
+>9548_reset
+9548_reset,400
+>9548_reset,2000
+9548_reset,2000
 ```
 
 **Sensor Reading**
