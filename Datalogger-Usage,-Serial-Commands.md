@@ -62,14 +62,14 @@ analog,1,power,22,points,5,dummies,3,interval_mm,10,debug,1
 
 Example:
 
-issueing the following command
+issuing the following command
 ```
-dht22,54,power,2,points,5,dummies,3,interval_mm,1000,debug,1
+dht22,54,power,2,points,5,dummies,3,interval_mm,200,debug,1
 ```
 Returns:
 
 ```
-dht22,54,power,2,points,5,dummies,3,interval_mm,1000,24.50,68.32,
+dht22,54,power,2,points,5,dummies,3,interval_mm,200,24.50,68.32,
 ```
 
 24.5 and 68.32 are respectively the temperature (Celsius) and humidity (percent) of the ambient environment measured by the onboard sensor.
@@ -79,6 +79,10 @@ dht22,54,power,2,points,5,dummies,3,interval_mm,1000,24.50,68.32,
 List i2c devices installed via multiplexer
 ```
 9548_search
+```
+**Reset Multiplexer**
+```
+9548_reset,<off duration in milliseconds>
 ```
 if an i2c sensor is installed in channel 0, you expect to see:
 
@@ -107,7 +111,7 @@ Done
 - si1145: uv
 
 ***Arguments:***
- - **power:** *Power switch number, -1 or omit if not switching (TO210223 it is necessary to put a dummy number rather than -1*)
+ - **power:** *Power switch number, -1 or omit if not switching
  - **points:** *Number of readings to be stored, default if omitted*
  - **dummies:** *Number of readings to be discarded prior to taking actual readings, default if omitted*
  - **interval_mm:**  *Time in milliseconds between readings, default if omitted*
