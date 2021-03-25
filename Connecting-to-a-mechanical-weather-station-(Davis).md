@@ -40,6 +40,13 @@ http://cactus.io/hookups/weather/anemometer/davis/hookup-arduino-to-davis-anemom
 Please note: it is quite important to put weight on the tripod feet or fix with mouniting wires to protect the weather station from being blew down by strong wind.
 
 
+##  Maintenance
+
+25/03/2021 
+It was found that the enclosure of the weather station on the roof was not sealed well as a small amount of water ponding underneath the battery and the desiccants were soaked. So, silicones were applied to the top of the enclosure.
+
+
+
 
 ##  Below are obsolete contents
 
