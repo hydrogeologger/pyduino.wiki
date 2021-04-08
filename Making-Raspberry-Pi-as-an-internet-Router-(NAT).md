@@ -23,25 +23,6 @@ sudo systemctl stop dnsmasq
 sudo systemctl stop hostapd
 ```
 
-### Configuring a static IP
-
-We are configuring a standalone network to act as a server, so the Raspberry Pi needs to have a static IP address assigned to the wireless port. This documentation assumes that we are using the standard 192.168.x.x IP addresses for our wireless network, so we will assign the server the IP address 192.168.4.1. It is also assumed that the wireless device being used is `wlan0`.
-
-To configure the static IP address, edit the dhcpcd configuration file with: 
-```bash
-sudo vim /etc/dhcpcd.conf
-```
-Go to the end of the file and edit it so that it looks like the following:
-```
-interface wlan0
-    static ip_address=192.168.4.1/24
-```
-Now restart the dhcpcd daemon and set up the new `wlan0` configuration:
-```
-sudo service dhcpcd restart
-```
-
-**critical: when you run this script remotely (e.g., using SSH), it is likely that the connection will be disrupted!! **
 
 ### Configuring the DHCP server (dnsmasq)
 
@@ -130,6 +111,27 @@ Edit **/etc/rc.local** and add this just above "exit 0" to install these rules o
 ```
 iptables-restore < /etc/iptables.ipv4.nat
 ```
+
+### Configuring a static IP
+
+We are configuring a standalone network to act as a server, so the Raspberry Pi needs to have a static IP address assigned to the wireless port. This documentation assumes that we are using the standard 192.168.x.x IP addresses for our wireless network, so we will assign the server the IP address 192.168.4.1. It is also assumed that the wireless device being used is `wlan0`.
+
+To configure the static IP address, edit the dhcpcd configuration file with: 
+```bash
+sudo vim /etc/dhcpcd.conf
+```
+Go to the end of the file and edit it so that it looks like the following:
+```
+interface wlan0
+    static ip_address=192.168.4.1/24
+```
+Now restart the dhcpcd daemon and set up the new `wlan0` configuration:
+```
+sudo service dhcpcd restart
+```
+
+**critical: when you run this script remotely (e.g., using SSH), it is likely that the connection will be disrupted!! **
+
 Reboot
 
 Using a wireless device, search for networks. The network SSID you specified in the hostapd configuration should now be present, and it should be accessible with the specified password.
