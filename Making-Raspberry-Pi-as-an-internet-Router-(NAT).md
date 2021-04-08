@@ -117,7 +117,7 @@ Edit **/etc/sysctl.conf** and uncomment this line:
 net.ipv4.ip_forward=1
 ```
 
-Add a masquerade for outbound traffic on eth0 (outbound **eth0** here mean a network that are permanently connected to internet):
+Add a masquerade for outbound traffic on eth0 (outbound **eth0** here mean a network that are permanently connected to the internet. **!!!If using 3G network, it is necessary to change 'eth0' to the outbound name of 3G!!!**):
 ```
 sudo iptables -t nat -A  POSTROUTING -o eth0 -j MASQUERADE
 ```
