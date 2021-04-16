@@ -8,6 +8,10 @@ To add a Raspberry Pi-based access point to an existing network, see [this secti
 
 In order to work as an access point, the Raspberry Pi will need to have access point software installed, along with DHCP server software to provide connecting devices with a network address. Ensure that your Raspberry Pi is using an up-to-date version of Raspbian (dated 2017 or later).
 
+Warning: must ensure 4G connection working properly (reverse SSH) before your next step
+
+Reference (strongly recommended): https://www.raspberrypi.org/documentation/configuration/wireless/access-point-routed.md
+
 Use the following to update your Raspbian installation:
 ```bash
 sudo apt-get update
