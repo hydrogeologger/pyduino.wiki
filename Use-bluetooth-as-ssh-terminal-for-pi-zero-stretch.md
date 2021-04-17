@@ -172,13 +172,13 @@ Finally
 sudo bt-adapter --set Discoverable 1
 ```
 
-Note that the above command will set to 0 after reboot, so we will need to permanently set the Bluetooth discoverable by editing the file **/etc/bluetooth/main.conf**
-
+Note:
+* The above command will set to 0 after reboot, so we will need to permanently set the Bluetooth discoverable by editing the file **/etc/bluetooth/main.conf**
 
 ```
 DiscoverableTimeout = 0
 ```
-
+* If swapping RPI hardware, bluetooth discoverable will be set back to 0 again.
 
 
 Connecting by Windows 10,  go to bluetooth -> add bluetooth or device -> bluetooth (now searching for device) -> click connecting -> right click bluetooth icon and right click and select 'join a personal area network' -> right click the device and select 'connect using access point' -> open up putty and ssh to 
