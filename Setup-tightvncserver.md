@@ -15,7 +15,7 @@ cd ~/.vnc
 rm passwd
 ```
 
-To get tightvncserver to start on reboot, please make sure password is set
+To get tightvncserver to start on reboot if rpi is set to boot to gui. # Please make sure password is set
 ```
 cd ~/.config
 mkdir autostart
