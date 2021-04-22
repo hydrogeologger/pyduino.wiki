@@ -199,4 +199,5 @@ then reboot the pi
 reference:
 https://raspberrypi.stackexchange.com/questions/29504/how-can-i-set-up-a-bluetooth-pan-connection-with-a-raspberry-pi-and-an-ipod
 
-
+**Run the line below when hostapd does not start at reboot**
+sudo /usr/sbin/hostapd -dd /etc/hostapd/hostapd.conf
