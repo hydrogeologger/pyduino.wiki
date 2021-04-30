@@ -154,6 +154,9 @@ returns:
 ***Data Pins:***
 50, 51, 52, 53
 
+***Alternate Ports:*** Analog A8 (62), A9 (63), A10 (64), A11 (65), A12 (66), A13 (67), A14 (68), A15 (69)
+- 15: *Used in conjunction with vsense, do not use if vsense is employed*
+
 ***Arguments:***
  - **power:** *Power switch number, -1 or omit if not switching*
  - **power_off:** *1, Default turns off power switch when done, 0, leave switch on when done*
