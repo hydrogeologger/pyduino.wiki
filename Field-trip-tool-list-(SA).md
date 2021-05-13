@@ -1,5 +1,7 @@
 
 
+Trip two
+
 * DONE: 10 moisture sensor, the other end will need to be a terminal with 1 as VCC, 2 as GND 3 as data. note: when installing the cable connectors to the panel at the bottom of the enclosure, drill to the right size (e.g., cable connector is 13mm, antenna hole is about 16mm, piezo needs 16mm hole, solar panel may require two holes). ensure that before the panel are fixed at the bottom of the enclosure, the rings inside the enclosure are screwed tightly. make sure that the point in each connector point to the same direction.
 
 * CZ: Davis weather station, assemble using wenqiang's guidance from pyduino page, the wires has already be cut and connected to a terminal. needs to be tested on the roof, and make the cable shortened. however it will require a slack in the cable so that any pull will not damage the system. (holes, required: 1. tipping bucket, 2, wind direction and speed, 3, temperature and humidity x 2. , 4. solar intensity x 3, 5. barometric pressure)
@@ -258,3 +260,58 @@
 * hat with neck flap
 * Snake gaiters
 * Tissue and kitchen towel to clean any mess or silicon tubing
+
+
+## Trip three
+
+Water sampling
+1.	Bottles (500ml and 100ml) and esky from ALSBribane
+2.	Micro low flow sampling pump from ECO Environmental
+3.	LDPE bonded tubing from ECO Environmental
+4.	Micropurge disposable bladder x10 from ECO Environmental
+5.	Level meters
+6.	Perri Pump
+7.	Hanna portable water quality multimeter x 1
+8.	Disposable latex gloves one box x1
+9.	TeleScoop - Water Sampler or similar, or a container
+10.	White Standard Thread Seal x2
+11.	Conductivity standard liquid
+12.	Syringe
+Soil sampling
+1.	Shovel x1
+2.	PVC pipes with caps x8
+3.	Duct tapes x 5
+4.	Heavy duty gloves x 2
+Field survey
+1.	Gumboots
+2.	GPS
+3.	Printed Spreadsheets
+4.	
+Maintenance of equipment
+1.	Cable ties in different sizes bulk
+2.	Desiccants bulk
+3.	Cutter
+4.	Screwdriver sets
+5.	Adjustable wrench 
+6.	Bolt and nuts for the solar panel
+7.	Short slotted angle
+8.	Allen key for cameras
+9.	Silicone tube gel
+10.	Hammer
+11.	Enclosure keys
+12.	Silicon tubing
+13.	Rust guard
+14.	10-14 metric wrench. 5/16 socket wrench
+15.	Extra antenna 
+16.	Fish waders
+17.	Spare data logger accessories
+18.	Multimetre
+Aerial images
+1.	Drone with batteries and SD card
+2.	Landing pad
+3.	Drone charger
+Water jug
+First aid kit
+Steel cap shoes high viz clothing
+19.	Hats
+20.	Face masks
