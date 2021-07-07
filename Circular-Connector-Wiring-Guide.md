@@ -8,7 +8,8 @@ The following table describes a 4-pin mapping of a circular connector, for a 3-p
 | 2 | V-/GND | Black |
 | 3 | Data | White* |
 | 4 | Misc/Heater | * |
-* Wire colour is a guideline, please use consistent wire combinations
+
+\* Wire colour is a guideline, please use consistent wire combinations
 
 ## I2C
 | Pin # | Description | Wire-Colour |
@@ -17,4 +18,5 @@ The following table describes a 4-pin mapping of a circular connector, for a 3-p
 | 2 | V-/GND | Black |
 | 3 | SCL | White* |
 | 4 | SDA | Green* |
-* Wire colour is a guideline, please use consistent wire combinations
+
+\* Wire colour is a guideline, please use consistent wire combinations
