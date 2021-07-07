@@ -252,7 +252,7 @@ Example:
 | -- | -- |
 | 5A 40 A1 | A 0 0 |
 
-| 24-bit Address|
+| 8-bit CRC|
 | -- |
 | 5A |
 
