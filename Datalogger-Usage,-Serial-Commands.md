@@ -243,6 +243,8 @@ or
 `fred9,<address>`
 
 ***Address:***
+Address is to be sent comprises of (zero-padded) 16 characters consisting of the above 64-bit ROM code, see above.
+<!---
 Address is comprised of first 3 bytes (24-bit) ROM 48-bit serial and 8-bit CRC, see above.
 
 `<24-bit address><8-bit CRC>`
@@ -262,7 +264,14 @@ Address of Device to Send
 | 5A 40 A1 | 5A |
 
 `Addr= 5A 40 A1 5A`
+--->
 
+Address of Device to Send
+| 8-bit family | 48-bit serial | 8-bit CRC
+|--|--|--|
+| 28 | 5A 40 A1 0A 00 00 | 5A |
+
+`Addr = 285A40A10A00005A`
 
 ***Arguments:***
  - **dgin:** *Digital port number, 3 - 5, 50 - 53*
@@ -273,6 +282,6 @@ Address of Device to Send
 
 Example:
 ```
-fred,5A40A15A,dgin,5,snpw,49,htpw,48,itv,1000,otno,5,debug,0
-fred9,5A40A15A,dgin,5,snpw,49,htpw,48,itv,1000,otno,5,debug,0
+fred,285A40A10A00005A,dgin,5,snpw,49,htpw,48,itv,1000,otno,5,debug,0
+fred9,285A40A10A00005A,dgin,5,snpw,49,htpw,48,itv,1000,otno,5,debug,0
 ```
