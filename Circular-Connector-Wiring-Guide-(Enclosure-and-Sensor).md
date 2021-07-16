@@ -20,3 +20,7 @@ The following table describes a 4-pin mapping of a circular connector, for a 3-p
 | 4 | SDA | Green* |
 
 \* Wire colour is a guideline, please use consistent wire combinations
+
+## Enclosure Connector Wiring NOTES
+#### Metal Connectors
+When using metal connectors for SDI-12 sensors, it has been noted that when there is no sensors connected, a pull down resistor is required to prevent logger from detected false sensors. Recommended 47k Ohm per sensor channel.
