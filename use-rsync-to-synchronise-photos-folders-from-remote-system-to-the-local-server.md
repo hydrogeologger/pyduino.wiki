@@ -1,7 +1,8 @@
-synchronise contents in the folder 'source' to the folder /home/users/destination/ at the remote machine
+Synchronise contents in the folder 'source' to the folder /home/users/destination/ at a remote machine
 
 ### 1. option 1
 
+Run the commands from the system that takes photos.
 
 ```
  rsync -a  --no-o --no-g  source/   user@abc.eait.edu:/home/users/destination/
