@@ -14,4 +14,6 @@
 
 1. [Creating a reversed SSH channel to program the field deployed monitoring system](https://github.com/hydrogeologger/pyduino/wiki/Making-a-reversing-SSH-tunnel)
 
+1. [Use rsync to synchronise photo folder from a remote system to a local server](https://github.com/hydrogeologger/pyduino/wiki/use-rsync-to-synchronise-photo-folder-from-a-remote-system-to-a-local-server)
+
 1. [Making a suction sensor](https://github.com/hydrogeologger/pyduino/wiki/Fabrication-of-soil-sensors)
