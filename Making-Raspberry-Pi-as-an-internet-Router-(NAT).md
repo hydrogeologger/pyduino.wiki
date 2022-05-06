@@ -41,7 +41,7 @@ Type or copy the following information into the dnsmasq configuration file and s
 
 ```
 interface=wlan0      # Use the require wireless interface - usually wlan0
-  dhcp-range=192.168.4.2,192.168.4.20,255.255.255.0,24h
+dhcp-range=192.168.4.2,192.168.4.20,255.255.255.0,24h
 ```
 
 So for `wlan0`, we are going to provide IP addresses between 192.168.4.2 and 192.168.4.20, with a lease time of 24 hours. If you are providing DHCP services for other network devices (e.g. eth0), you could add more sections with the appropriate interface header, with the range of addresses you intend to provide to that interface.
@@ -95,6 +95,13 @@ Now start up the remaining services:
 sudo systemctl start hostapd
 sudo systemctl start dnsmasq
 ```
+If dnsmasq fail to start, may need to add `bind-interface` to `/etc/dnsmasq.conf` and restart dnsmasq
+```
+interface=wlan0      # Use the require wireless interface - usually wlan0
+bind-interfaces
+dhcp-range=192.168.4.2,192.168.4.20,255.255.255.0,24h
+```
+
 ### Add routing and masquerade
 
 Edit **/etc/sysctl.conf** and uncomment this line:
