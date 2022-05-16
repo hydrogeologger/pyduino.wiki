@@ -2,11 +2,17 @@
 
 Trip two
 
-* DONE: 10 moisture sensor, the other end will need to be a terminal with 1 as VCC, 2 as GND 3 as data. note: when installing the cable connectors to the panel at the bottom of the enclosure, drill to the right size (e.g., cable connector is 13mm, antenna hole is about 16mm, piezo needs 16mm hole, solar panel may require two holes). ensure that before the panel are fixed at the bottom of the enclosure, the rings inside the enclosure are screwed tightly. make sure that the point in each connector point to the same direction.
 
-* CZ: Davis weather station, assemble using wenqiang's guidance from pyduino page, the wires has already be cut and connected to a terminal. needs to be tested on the roof, and make the cable shortened. however it will require a slack in the cable so that any pull will not damage the system. (holes, required: 1. tipping bucket, 2, wind direction and speed, 3, temperature and humidity x 2. , 4. solar intensity x 3, 5. barometric pressure)
 
-* Holder for the Vaisala weather station ? 
+* DONE: 10 moisture sensor, the other end will need to be a terminal with 1 as VCC, 2 as GND 3 as data. note: when installing the cable connectors to the panel at the bottom of the enclosure, drill to the right size (e.g., cable connector is 13mm, antenna hole is about 16mm, piezometre needs 16mm hole, solar panel may require two holes). Ensure that before the panel are fixed at the bottom of the enclosure, the rings inside the enclosure are screwed tightly. make sure that the point in each connector point to the same direction.
+
+* CZ: Davis weather station, assemble using wenqiang's guidance from pyduino page, the wires has already be cut and connected to a terminal. needs to be tested on the roof, and make the cable shortened. however it will require a slack in the cable so that any pull will not damage the system. (holes, required: 1. tipping bucket, 2, wind direction and speed, 3, temperature and humidity x 2. , 4. solar intensity x 3, 5. barometric pressure, 6. at least extra holes in case of any further maintenance.)
+
+* CZ: extra cable gland and connectors. some enclosures may lose their connectors, and they need to be added.
+
+* CZ: 
+
+* Holder for the Vaisala weather station, 25mm U bolt for SA3.
 
 * DONE: NEED one more: 3 data loggers, within three enclosures
 
@@ -183,17 +189,19 @@ Trip two
 
 * local Bunnings: 60 cm Blue Fencing Accessory Post Driver 
 
-* Bunnings: Craft right 3 Piece Plier Set  to wire the meshes. and fix guywires
+* Bunnings: Craft right 3 Piece Plier Set  to wire the meshes. and fix guywires.
 
-* Bunnings: adjustable wrench to fix guywires, fixed wrench would be better, best to take 10,11,12,13,14 metric wrench and socket wrench (if available)
+* Bunnings: adjustable wrench to fix guywires, fixed wrench would be better, best to take 10,11,12,13,14 metric wrench and socket wrench (if available).
 
 * Bunnings: screw driver set, to attach sensors and fix water pipe clamp.
 
 * Bunnings: silicone tubing to seal cable joints, and fix bird spikes.
 
-* YX: bring a few storm pipe clamp. to mount all the extra cables to the tripod. we got six, in box 1
+* YX: bring a few storm pipe clamp. to mount all the extra cables to the tripod. we got six, in box 1.
 
-* YX: ear plug to seal any unused pins
+* CZ: ear plug to seal any unused pins.
+
+* CZ: extra **quarter turn locks** so that if a lock is damaged, we can order another one. bring a orginal one to bunnings to ensure it is compatible.
 
 * CZ and YX: burn camera software image, and allocate all the equipment in the enclosure, put desiccant inside the enclosure.
 
@@ -246,20 +254,20 @@ Trip two
 * heat shrink, assorted bolts and nuts
 * Bunnings: masonry drill bit and hammer drill and 10-13mm masonry sleeve anchor or bolts and nuts
 
-* Bunnings: propane gas fill to fill the gas soldering gun
-* Bunnings: bamboo sticks for making flags
-* cable pipe, to arrange all the cables inside to avoid direct sun exposure.
-* adjustable wrench
-* borehole digger
-* bricks to set as the base of the tripod, hammer drill to drill a 13mm hole, 10mm bolts, nuts and washers,
+* Bunnings: propane gas fill to fill the gas soldering gun.
+* Bunnings: bamboo sticks for making flags.
+* Cable pipe, to arrange all the cables inside to avoid direct sun exposure.
+* Adjustable wrench
+* Borehole digger
+* Bricks to set as the base of the tripod, hammer drill to drill a 13mm hole, 10mm bolts, nuts and washers. it needs to ensure that the brick is solid, as some of the sandy mansory bricks are quite easy to brike. **THIS IS A CRITICAL ELEMENT OF A MONITORING SYSTEM**
 
 
 * extra dataloger legs and self tapping screws to ensure if the logger is falling, there are extra items to fix it.
-* tripod and camera clamp to record the work flow
+* tripod and camera clamp to record the work flow.
 * Corrugated Conduit to hid all the cables.
-* hat with neck flap
-* Snake gaiters
-* Tissue and kitchen towel to clean any mess or silicon tubing
+* hat with neck flap.
+* Snake gaiters, which may be replaced by rubber boots.
+* Tissue and kitchen towel to clean any mess or silicon tubing.
 
 
 ## Trip three
@@ -269,19 +277,21 @@ Water sampling
 2.	Micro low flow sampling pump from ECO Environmental
 3.	LDPE bonded tubing from ECO Environmental
 4.	Micropurge disposable bladder x10 from ECO Environmental
-5.	Level meters
-6.	Perri Pump
-7.	Hanna portable water quality multimeter x 1
-8.	Disposable latex gloves one box x1
-9.	TeleScoop - Water Sampler or similar, or a container
-10.	White Standard Thread Seal x2
-11.	Conductivity standard liquid
-12.	Syringe
+5.	Level meters.
+6.	Perri Pump.
+7.	Hanna portable water quality multimeter x 1.
+8.	Disposable latex gloves one box x 1.
+9.	TeleScoop - Water Sampler or similar, or a container.
+10.	White Standard Thread Seal x2.
+11.	Conductivity standard liquid.
+12.	Syringe.
+
 Soil sampling
 1.	Shovel x1
 2.	PVC pipes with caps x8
 3.	Duct tapes x 5
 4.	Heavy duty gloves x 2
+
 Field survey
 1.	Gumboots
 2.	GPS
