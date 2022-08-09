@@ -39,7 +39,8 @@ The main components of the camera are shown as follows:
 * --hflip, -hf  : Flip image horizontally (if camera is installed upside down)
 * --thumb, -th  : Set thumbnail parameters (x:y:quality) or none.
 * --quality, -q	: Set jpeg quality <0 to 100>. Quality is logarithmic. `-q 13` is approximately 80% jpeg quality.\
-![raspistill image quality relationship](https://forums.raspberrypi.com/download/file.php?id=39825)\
+![raspistill image quality relationship](https://github.com/hydrogeologger/pyduino/assets/76499600/88529d54-9453-43d7-94c0-cb3ad864a8ba)\
+![raspistill image filesize](https://github.com/hydrogeologger/pyduino/assets/76499600/f96438ce-4e60-406d-8758-521b36e20553)\
 [https://forums.raspberrypi.com/viewtopic.php?t=73174#p526713](https://forums.raspberrypi.com/viewtopic.php?t=73174#p526713)\
 [https://forums.raspberrypi.com/viewtopic.php?t=73174#p1727499](https://forums.raspberrypi.com/viewtopic.php?t=73174#p1727499)
 
@@ -59,3 +60,16 @@ The main components of the camera are shown as follows:
 			if SCREEN_DISPLAY:print('Taking photo failed')
 			print(type(error))
 			print(error)
+
+
+
+## Converting existing large size photos to a reduced size
+Below is the commands to convert the existing large jpg files in a folder to reduced sizes.
+### convert_to_small photos.sh
+        mkdir converted
+        for file in *.jpg; do 
+           echo $file
+           convert -resize 30% $file ${file}_resized.jpg;
+           mv ${file}_resized.jpg converted/; 
+        done
+
