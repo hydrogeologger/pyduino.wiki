@@ -120,6 +120,7 @@
 
 
 ## check list before departing from field
+1. Lay out all the cables below the enclosure and ensure they are facing south (with less sun light)
 1. Use long-nose pliers to check Individual cable connection to din rails
 1. Check if guy wire is tight
 1. Check if the bottom of the tripod is supported either by concrete pegs (soft ground) or bolts (concrete ground)
